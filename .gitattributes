@@ -1,0 +1,2 @@
+*.sh text eol=lf
+interview.env text eol=lf

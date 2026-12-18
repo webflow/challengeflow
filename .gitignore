@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+.idea/
+.interview-language
+.env
+.env.*
+!.env.example
+!.env.*.example
+/challenges/*/*/data/app.db*
